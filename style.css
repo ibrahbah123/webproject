@@ -1,0 +1,154 @@
+*{
+  margin: 0;
+  padding: 0; 
+  font-size: 15px;
+}
+body{
+  min-height: 90vh;
+ background-image: url(IMG_3882.WEBP); 
+ background-size: cover; 
+ background-repeat: no-repeat; 
+ background-position: center;
+ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+nav{
+  background-color: white; 
+  box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.1); 
+}
+nav ul{
+ width: 100%;
+ list-style: none;  
+ display: flex;
+ justify-content: flex-end;
+ align-items: center;
+}
+nav li{
+    height: 50px;
+}
+nav a{
+  height: 100%;
+  padding: 0 30px;
+  text-decoration: none;
+  display: flex; 
+  align-items: center;
+  color: black; 
+}
+nav a:hover{
+  background-color: #f0f0f0;  
+}
+nav li:first-child{
+  margin-right: auto;  
+}
+.sidebar{
+  position: fixed;
+  top: 0; 
+  right: 0; 
+  height: 100vh;
+  width: 250px;
+  z-index: 999;
+  background-color: white;
+  backdrop-filter: blur 10px;
+  box-shadow: -10px 0 10px rgba(0, 0, 0, 0.1);
+  display: none;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.sidebar li{
+  width: 100%;   
+}
+.section{
+  display: flex;
+  justify-content: space-between;
+  
+}
+ .section img{
+  max-height: 50px;
+  max-width: 20px;
+  object-fit: cover;
+  vertical-align: middle;
+ }
+.sidebar a{
+ width: 100%;   
+}
+@media(max-width:800px){
+  .hideOnMobile{
+   display: none; 
+  } 
+    
+}
+footer{
+  position: absolute;
+  bottom: 0;
+  background: white;
+  padding-top: 50px;
+  width: 100%;
+  font-size: 0px;
+  padding: 0px 0;
+}
+.container{
+  background-color: white;
+  height: 50px;
+  width: 1140px;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+}
+.footer-content{
+  width: 33.3%;
+  text-align: center;
+}
+h1{
+  font-size: 20px;
+  margin-bottom: 1px;
+  text-align: center;
+}
+.footer-content p{
+  width: 190px;
+  margin: auto;
+  padding: 7px;
+
+}
+.footer-content ul{
+  text-align: center;
+}
+.list{
+  padding: 0;
+  
+}
+.list li{
+  width: auto;
+  text-align: center;
+  list-style-type: none;
+  padding: 7px;
+  position: relative;
+}
+.list li::before{
+  content: '';
+  position: absolute;
+  transform: translate(-50%,-50%);
+  left: 50%;
+  top: 100%;
+  width: 0;
+  height: 2px;
+  background: black;
+  transition-duration: .5s;
+}
+.list li:hover::before{
+  width: 70px;
+}
+
+a{
+  text-decoration: none;
+  color: black;
+}
+a:hover{
+  color: black;
+}
+p{
+  font-size: 12px;
+}
+
+
+
+
